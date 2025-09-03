@@ -1,0 +1,18 @@
+graph TD
+    A[Despesas Operacionais - Custos de Linha] --> B{Normal: Reduzem Lucro}
+    B --> C[Lucro Líquido Real]
+
+    A --> D{Fraude WorldCom: Capitalizadas}
+    D --> E[Aumentam Ativos]
+    D --> F[Reduzem Despesas]
+    E --> G[Lucro Líquido Artificialmente Inflado]
+    F --> G
+
+    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style B fill:#bbf,stroke:#333,stroke-width:2px
+    style C fill:#afa,stroke:#333,stroke-width:2px
+    style D fill:#f66,stroke:#333,stroke-width:2px
+    style E fill:#ffc,stroke:#333,stroke-width:2px
+    style F fill:#ffc,stroke:#333,stroke-width:2px
+    style G fill:#faa,stroke:#333,stroke-width:2px
+
